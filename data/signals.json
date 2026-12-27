@@ -129,9 +129,9 @@
       }
     },
     {
-      "generatedAt": "2026-12-20T04:51:01.183Z",
-      "period": "weekly",
-      "start": "2026-12-20T00:00:00.000Z",
+      "generatedAt": "2026-12-27T05:28:16.693Z",
+      "period": "daily",
+      "start": "2026-12-27T00:00:00.000Z",
       "signals": 0,
       "health": {
         "total": 0,
@@ -254,8 +254,8 @@
       }
     },
     {
-      "generatedAt": "2026-12-27T05:28:16.693Z",
-      "period": "daily",
+      "generatedAt": "2026-12-27T05:34:49.113Z",
+      "period": "weekly",
       "start": "2026-12-27T00:00:00.000Z",
       "signals": 0,
       "health": {
